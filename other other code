@@ -1,0 +1,16 @@
+function sayHello() {
+  alert("Welcome to TherianGPT! 🐾💗");
+}
+
+function generateMask() {
+  const masks = [
+    "A fluffy wolf mask with purple gems! 🐺",
+    "A magical fox mask with flowers! 🦊",
+    "A celestial cat mask with crystals! 🐱",
+    "A forest deer mask with leaves! 🦌"
+  ];
+
+  const randomMask = masks[Math.floor(Math.random() * masks.length)];
+
+  document.getElementById("maskResult").textContent = randomMask;
+}
