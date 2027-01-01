@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TherianGPT 🐾</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐾 TherianGPT</h1>
+    <p>Your magical therian world!</p>
+  </header>
+
+  <main>
+    <h2>Welcome to TherianGPT!</h2>
+    <p>Explore, create, learn, and connect with your inner wild.</p>
+
+    <section>
+      <h2>🐺 Therian Chat</h2>
+      <p>Chat with your therian AI companion!</p>
+    </section>
+
+    <section>
+      <h2>🎨 Mask Creator</h2>
+      <p>Dream up your next amazing mask design!</p>
+    </section>
+
+    <section>
+      <h2>🐾 Theriotype Explorer</h2>
+      <p>Discover and learn about different animals.</p>
+    </section>
+
+    <section>
+      <h2>🌿 Quadrobics</h2>
+      <p>Learn safe movement tips and practice carefully.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with paws and love 💗</p>
+  </footer>
+</body>
+</html>
