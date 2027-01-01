@@ -1,0 +1,35 @@
+body {
+  background: linear-gradient(135deg, #fce4ec, #e1bee7, #d1c4e9);
+  color: #49345b;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background: #a66bb5;
+  color: white;
+  padding: 35px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+main {
+  padding: 25px;
+}
+
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 500px;
+  box-shadow: 0 4px 12px #0002;
+}
+
+footer {
+  padding: 20px;
+  color: #49345b;
+}
