@@ -12,5 +12,10 @@ function generateMask() {
 
   const randomMask = masks[Math.floor(Math.random() * masks.length)];
 
-  document.getElementById("maskResult").textContent = randomMask;
-}
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+
+<h2>Welcome to TherianGPT!</h2><button onclick="sayHello()">Enter TherianGPT 🐾</button>
+
+<button onclick="generateMask()">Generate a Mask 🎨</button>
+
+<p id="maskResult"></p>
